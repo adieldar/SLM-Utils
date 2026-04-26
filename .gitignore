@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# Harrier ONNX exported artifacts (regenerate via export_harrier_onnx.py)
+harrier-onnx-export/harrier-onnx/*.onnx
+harrier-onnx-export/harrier-onnx/*.onnx.data
+harrier-onnx-export/harrier-onnx/*.zip
+harrier-onnx-export/harrier-onnx/tokenizer.json
+harrier-onnx-export/harrier-onnx/tokenizer_config.json
